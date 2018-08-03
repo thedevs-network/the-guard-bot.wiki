@@ -13,7 +13,6 @@
     -   [`/unban`](#unban)
     -   [`/user`](#user)
     -   [`/addcommand`](#addcommand)
-        -   [Example](#example)
     -   [`/removecommand`](#removecommand)
 -   [Everyone](#everyone)
     -   [`/staff`](#staff)
