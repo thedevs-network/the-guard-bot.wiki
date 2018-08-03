@@ -1,0 +1,1 @@
+Need help with The Guard? Join our [Support Chat](https://t.me/theguardsupport).
