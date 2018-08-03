@@ -1,12 +1,10 @@
-# Plugins #
-
 Plugins let you extend the bot with new functionality
 without touching source code of the bot.
 
 
-## Using plugins ##
+## Using plugins
 
-To use a plugin, put it in this directory and add its name
+To use a plugin, put it in the /plugins directory and add its name
 to `plugins` array in `config.js`.
 
 If `plugins` is undefined, no plugins are loaded.
