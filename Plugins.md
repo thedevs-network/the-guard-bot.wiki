@@ -15,7 +15,7 @@ If you want no plugins to be loaded, explicitly set it to an empty array.
 ## Creating a plugin
 
 A plugin is basically "requirable"
-(JS file, or directory with `index.js`)
+(TS or JS file, or directory with `index.js`)
 which exports a valid Telegraf handler
 (usually function or `Composer` instance).
 
@@ -30,6 +30,5 @@ module.exports = Composer.command('ping', (ctx, next) =>
   ctx.reply('Pong!'));
 ```
 
-## Known Plugins
-[Code Detection Plugin](https://gist.github.com/GingerPlusPlus/ef6273e4155bc5db89e4db8b3bdc14a8)  
-[Plugin adding /delete command](https://github.com/thedevs-network/the-guard-bot/issues/83#issuecomment-409486247)
+## Get Plugins
+See the [the-guard-bot-plugins](https://github.com/thedevs-network/the-guard-bot-plugins) repository for examples
