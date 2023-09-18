@@ -24,7 +24,7 @@ Plugins are similar to [micro-bot] bots.
 ### A simple `/ping` command
 ```
 'use strict';
-const Composer = require('telegraf/composer');
+const { Composer } = require('telegraf');
 
 module.exports = Composer.command('ping', (ctx, next) =>
   ctx.reply('Pong!'));
